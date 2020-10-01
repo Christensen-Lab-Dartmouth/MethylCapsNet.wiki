@@ -2,6 +2,11 @@ Welcome to the MethylCapsNet wiki!
 
 Currently, the wiki is being refactored. Stay tuned for updates! You can find our arxiv here: https://www.biorxiv.org/content/10.1101/2020.08.14.251306v1  
 
+Experimental Docker build command:
+```
+docker build docker/ -t methylcapsnet:0.1
+```
+
 Basic Run Commands:  
 ```
 methylcaps-hypscan hyperparameter_scan -ic disease_only -gpu -t -j 2 -a "conda activate methylnet" -u -tt 120 -rs 42 -ne 1 -s random
