@@ -5,6 +5,8 @@ Currently, the wiki is being refactored. Stay tuned for updates! You can find ou
 Experimental Docker build command:
 ```
 docker build docker/ -t methylcapsnet:0.1
+docker run methylcapsnet:0.1
+methylcaps-model test_pipeline
 ```
 
 Basic Run Commands:  
